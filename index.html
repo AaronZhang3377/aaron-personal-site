@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://aaron.1984mediastudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aaron.1984mediastudio.com/">
+<meta property="og:title" content="GodB1essUSA · 在美华人中文实用指南">
+<meta name="description" content="GodB1essUSA — 面向在美华人的中文实用 PDF：入籍考试128题中英对照手册、庇护与移民文件清单、理财报税、美国生活指南，多份免费领取。">
+<link rel="icon" href="data:,">
+<title>GodB1essUSA · 在美华人中文实用指南</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1f3d; --navy2:#10294e; --navy3:#16335f;
+    --gold:#c9a227; --gold2:#e3c35a; --gold-soft:#f3e5b8;
+    --bg:#f7f5ef; --surface:#ffffff; --surface2:#efece2;
+    --ink:#16233a; --muted:#5b6a82; --line:#ddd8c8;
+    --btn-ink:#0a1f3d;
+    --shadow:0 18px 40px rgba(10,31,61,.14);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#081527; --surface:#0f2444; --surface2:#122b52;
+      --ink:#eef2f9; --muted:#a9b8d0; --line:#24406a;
+      --shadow:0 18px 40px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  @media (min-width:760px){ body{padding-bottom:0} }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Noto Serif SC","Songti SC",serif;line-height:1.3;margin:0}
+  .en{font-family:Georgia,"Times New Roman",serif}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,31,61,.96);color:#fff;
+    border-bottom:2px solid var(--gold);
+  }
+  .topbar .wrap{display:flex;align-items:center;gap:16px;min-height:58px}
+  .brand{font-weight:900;letter-spacing:.02em;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+  .brand b{color:var(--gold2)}
+  .topnav{display:none;gap:22px;margin-left:auto}
+  .topnav a{color:#d7e1f2;text-decoration:none;font-size:.92rem;padding:8px 2px}
+  .topnav a:hover{color:#fff}
+  @media(min-width:760px){.topnav{display:flex}}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:46px;padding:10px 22px;border-radius:999px;
+    font-weight:700;font-size:.98rem;text-decoration:none;cursor:pointer;
+    border:1.5px solid transparent;transition:transform .15s ease,background .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--btn-ink)}
+  .btn-gold:hover{filter:brightness(1.06)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-navy{background:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn-navy{background:var(--gold);color:var(--btn-ink)} }
+  .btn-sm{min-height:40px;padding:7px 16px;font-size:.9rem;white-space:nowrap}
+  .topbar .btn{margin-left:auto}
+  @media(min-width:760px){.topbar .btn{margin-left:0}}
+  .lang-toggle{
+    display:inline-flex;margin-left:auto;border:1.5px solid rgba(255,255,255,.45);
+    border-radius:999px;overflow:hidden;flex:none;
+  }
+  @media(min-width:760px){.lang-toggle{margin-left:0}}
+  .lang-toggle button{
+    appearance:none;border:0;background:transparent;color:#d7e1f2;cursor:pointer;
+    font:inherit;font-weight:700;font-size:.88rem;min-height:38px;padding:6px 14px;
+  }
+  .lang-toggle button[aria-pressed="true"]{background:var(--gold);color:var(--btn-ink)}
+  @media(max-width:560px){
+    .brand{font-size:.95rem}
+    .topbar .wrap{gap:10px}
+    .topbar .btn{padding:7px 12px}
+    .lang-toggle button{padding:6px 10px}
+  }
+  .en-sub{display:none}
+  body.lang-en .en-sub{
+    display:block;color:#a9bede;font-size:.85rem;line-height:1.45;margin-top:5px;
+    font-family:Georgia,"Times New Roman",serif;font-weight:400;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(201,162,39,.28), transparent 60%),
+      linear-gradient(160deg,var(--navy3),var(--navy) 55%,#061426);
+    color:#fff;overflow:hidden;
+  }
+  .hero .wrap{display:grid;gap:36px;padding:52px 20px 56px}
+  @media(min-width:860px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;padding:76px 20px 84px}}
+  .hero .kicker{color:var(--gold2);font-weight:700;font-size:.92rem;letter-spacing:.14em;margin:0 0 14px}
+  .hero h1{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900}
+  .hero h1 .hl{color:var(--gold2)}
+  .hero .sub{color:#c9d6ec;font-size:1.05rem;margin:18px 0 8px;max-width:34em}
+  .hero .sub-en{color:#8fa5c6;font-size:.95rem;margin:0 0 28px;max-width:36em}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;color:#c9d6ec;font-size:.92rem}
+  .hero-points span::before{content:"✓ ";color:var(--gold2);font-weight:900}
+
+  /* book cover mockup */
+  .cover-stage{display:flex;justify-content:center;perspective:900px}
+  .book{
+    width:min(300px,78vw);aspect-ratio:3/4.1;border-radius:6px 14px 14px 6px;
+    background:linear-gradient(150deg,#173763,#0a1f3d 70%);
+    border:1px solid rgba(227,195,90,.55);
+    box-shadow:24px 30px 50px rgba(0,0,0,.45), inset 6px 0 14px rgba(0,0,0,.35);
+    transform:rotateY(-9deg) rotateX(2deg);
+    padding:26px 24px;color:#fff;display:flex;flex-direction:column;position:relative;
+  }
+  .book::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:rgba(227,195,90,.4)}
+  .book .b-kicker{color:var(--gold2);font-size:.72rem;letter-spacing:.22em;font-weight:700}
+  .book .b-title{font-family:"Noto Serif SC",serif;font-weight:900;font-size:1.72rem;line-height:1.35;margin-top:14px}
+  .book .b-title em{font-style:normal;color:var(--gold2)}
+  .book .b-en{color:#a9bede;font-size:.82rem;margin-top:10px;line-height:1.5}
+  .book .b-rule{height:2px;background:var(--gold);width:52px;margin:18px 0}
+  .book .b-feat{color:#d7e1f2;font-size:.86rem;line-height:1.9}
+  .book .b-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;color:#8fa5c6;font-size:.78rem}
+  .book .b-price{color:var(--gold2);font-size:1.35rem;font-weight:900;font-family:Georgia,serif}
+
+  /* ---------- sections ---------- */
+  section{padding:56px 0}
+  @media(min-width:860px){section{padding:76px 0}}
+  .sec-head{max-width:42em;margin-bottom:34px}
+  .sec-head .kicker{color:var(--gold);font-weight:700;letter-spacing:.14em;font-size:.85rem;margin:0 0 10px}
+  @media (prefers-color-scheme: dark){.sec-head .kicker{color:var(--gold2)}}
+  .sec-head h2{font-size:clamp(1.55rem,4.5vw,2.2rem);font-weight:900}
+  .sec-head p{color:var(--muted);margin:12px 0 0}
+  .badge{
+    display:inline-block;background:var(--gold);color:var(--btn-ink);
+    font-size:.78rem;font-weight:900;padding:3px 12px;border-radius:999px;letter-spacing:.06em;
+  }
+  .badge-soft{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+
+  /* flagship */
+  .flag-grid{display:grid;gap:28px}
+  @media(min-width:860px){.flag-grid{grid-template-columns:1fr 1fr;align-items:start}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .flag-card{padding:28px}
+  .flag-card h3{font-size:1.4rem;font-weight:900;margin:14px 0 4px}
+  .flag-card .en-title{color:var(--muted);font-size:.95rem;margin:0 0 16px}
+  .feat-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+  .feat-list li{padding-left:28px;position:relative}
+  .feat-list li::before{content:"✓";position:absolute;left:2px;color:var(--gold);font-weight:900}
+  .price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .price{font-family:Georgia,serif;font-size:2.2rem;font-weight:700}
+  .price-note{color:var(--muted);font-size:.9rem}
+  .buy-note{color:var(--muted);font-size:.85rem;margin:12px 0 0}
+
+  .samples{display:grid;gap:16px}
+  .samples > p{margin:0;color:var(--muted);font-size:.95rem}
+  .qa{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .qa .q-num{color:var(--gold);font-weight:900;font-size:.82rem;letter-spacing:.1em}
+  @media (prefers-color-scheme: dark){.qa .q-num{color:var(--gold2)}}
+  .qa .q-en{font-family:Georgia,serif;font-size:1.08rem;font-weight:700;margin:6px 0 2px}
+  .qa .q-zh{color:var(--muted);margin:0 0 12px}
+  .qa .a{background:var(--surface2);border-radius:10px;padding:12px 16px;margin:0 0 10px}
+  .qa .a b{color:var(--gold)}
+  @media (prefers-color-scheme: dark){.qa .a b{color:var(--gold2)}}
+  .qa .why{color:var(--muted);font-size:.92rem;margin:0}
+
+  /* product grid */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .chip{
+    min-height:40px;padding:8px 18px;border-radius:999px;cursor:pointer;
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
+    font:inherit;font-weight:700;font-size:.92rem;
+  }
+  .chip .n{opacity:.55;font-weight:500;margin-left:4px}
+  .chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{background:var(--gold);color:var(--btn-ink);border-color:var(--gold)}}
+  .grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .guide{display:flex;flex-direction:column;overflow:hidden}
+  .guide[hidden]{display:none}
+  .guide .g-head{
+    background:linear-gradient(140deg,var(--navy3),var(--navy));color:#fff;
+    padding:20px 22px 16px;border-bottom:3px solid var(--gold);
+  }
+  .guide .g-head .g-tag{color:var(--gold2);font-size:.75rem;font-weight:700;letter-spacing:.16em}
+  .guide .g-head .g-flag{
+    float:right;background:var(--gold);color:var(--btn-ink);
+    font-size:.72rem;font-weight:900;padding:2px 10px;border-radius:999px;letter-spacing:.04em;
+  }
+  .guide .g-head h3{font-size:1.13rem;font-weight:900;margin-top:6px}
+  .guide .g-body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
+  .guide .g-body p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+  .guide .g-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .guide .g-price{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;line-height:1.25}
+  .guide .g-price small{display:block;font-family:inherit;font-size:.75rem;color:var(--muted);font-weight:400}
+  .guide .g-price.free{font-family:inherit;font-size:1.15rem;font-weight:900;color:var(--gold)}
+  @media (prefers-color-scheme: dark){.guide .g-price.free{color:var(--gold2)}}
+  .grid-note{color:var(--muted);font-size:.85rem;margin:22px 0 0}
+
+  /* bundle */
+  .bundle{
+    background:linear-gradient(150deg,var(--navy3),var(--navy) 65%);color:#fff;
+    border-radius:22px;padding:34px 28px;border:1px solid rgba(227,195,90,.5);
+    display:grid;gap:20px;
+  }
+  @media(min-width:860px){.bundle{grid-template-columns:1.4fr .6fr;align-items:center;padding:44px}}
+  .bundle h2{font-size:clamp(1.4rem,4vw,1.9rem);font-weight:900}
+  .bundle p{color:#c9d6ec;margin:12px 0 0;max-width:36em}
+  .bundle .b-side{text-align:left}
+  @media(min-width:860px){.bundle .b-side{text-align:center}}
+  .bundle .b-price{color:var(--gold2);font-weight:900;font-size:1.6rem;font-family:Georgia,serif;margin:0 0 14px}
+  .bundle .b-price small{display:block;font-family:inherit;font-size:.82rem;color:#a9bede;font-weight:400}
+
+  /* about + faq */
+  .about-grid{display:grid;gap:28px}
+  @media(min-width:860px){.about-grid{grid-template-columns:1fr 1fr;align-items:start}}
+  .about-card{padding:28px}
+  .about-card h3{font-size:1.3rem;font-weight:900;margin-bottom:12px}
+  .about-card p{color:var(--muted);margin:0 0 14px}
+  .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .socials a{
+    display:inline-flex;align-items:center;min-height:42px;padding:8px 18px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--surface);text-decoration:none;font-weight:700;font-size:.92rem;
+  }
+  .socials a:hover{border-color:var(--gold)}
+  details.faq{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+  details.faq summary{
+    cursor:pointer;font-weight:700;padding:16px 20px;min-height:48px;
+    display:flex;align-items:center;list-style:none;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"＋";margin-left:auto;color:var(--gold);font-weight:900;padding-left:14px}
+  details.faq[open] summary::after{content:"－"}
+  details.faq .faq-body{padding:0 20px 18px;color:var(--muted)}
+  details.faq .faq-body p{margin:0}
+
+  footer{background:var(--navy);color:#a9bede;padding:44px 0 40px;border-top:2px solid var(--gold)}
+  footer .wrap{display:grid;gap:18px}
+  footer .f-brand{color:#fff;font-weight:900;font-size:1.1rem}
+  footer .f-brand b{color:var(--gold2)}
+  footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+  footer nav a{color:#d7e1f2;text-decoration:none;padding:6px 0}
+  footer nav a:hover{color:#fff}
+  footer .fine{font-size:.83rem;color:#7e93b5;margin:0;max-width:52em}
+
+  /* sticky mobile buy bar */
+  .buybar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(10,31,61,.97);color:#fff;border-top:2px solid var(--gold);
+    padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    display:flex;align-items:center;gap:14px;
+  }
+  .buybar .bb-text{flex:1;min-width:0}
+  .buybar .bb-title{font-weight:900;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .buybar .bb-price{color:var(--gold2);font-weight:900;font-size:.9rem}
+  @media(min-width:760px){.buybar{display:none}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">God<b>B1ess</b>USA</a>
+    <nav class="topnav" aria-label="站内导航">
+      <a href="#flagship">入籍手册</a>
+      <a href="#guides">全部产品</a>
+      <a href="#about">关于 1984</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="语言 / Language">
+      <button type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-gold btn-sm" href="https://payhip.com/GodB1essUSA" target="_blank" rel="noopener">去 Payhip 店铺</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">在美华人 · 中文实用指南</p>
+        <h1>在美国生活，<br>先把<span class="hl">最难的几件事</span>弄明白</h1>
+        <p class="sub">入籍128题手册系统备考，庇护与移民文件、理财报税、驾照租房等 27 份中文 PDF 清单——手机上就能看，照着清单逐项做，多份免费领取。</p>
+        <p class="sub-en en">Practical Chinese-language PDF guides for life in the U.S. — citizenship test, immigration paperwork, taxes &amp; money, and everyday life. Several are free.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="https://payhip.com/b/ZyY6K" target="_blank" rel="noopener">入籍128题手册 · $12.99</a>
+          <a class="btn btn-ghost" href="#guides">浏览全部 27 份指南</a>
+        </div>
+        <div class="hero-points">
+          <span>全中文讲解</span>
+          <span>多份免费领取</span>
+          <span>Payhip 付款后邮箱下载</span>
+        </div>
+      </div>
+      <div class="cover-stage" aria-hidden="true">
+        <div class="book">
+          <div class="b-kicker">GODB1ESSUSA · 入籍备考</div>
+          <div class="b-title">美国入籍考试<br><em>128题</em>中英对照<br>刷题手册</div>
+          <div class="b-en en">U.S. Naturalization Test<br>128 Questions · Bilingual Guide</div>
+          <div class="b-rule"></div>
+          <div class="b-feat">英文原题 ＋ 中文翻译<br>标准答案（中英）<br>每题一句中文讲解</div>
+          <div class="b-foot"><span>按官方顺序排列</span><span class="b-price">$12.99</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLAGSHIP -->
+  <section id="flagship">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">主打产品 · FLAGSHIP</p>
+        <h2>入籍考试，一本手册搞定128题</h2>
+        <p>为正在准备入籍面试的华人申请人而做，也适合子女买给父母一起备考：不用啃英文题库，每道题都有中文对照和一句讲清「为什么」。</p>
+      </div>
+      <div class="flag-grid">
+        <article class="card flag-card">
+          <span class="badge">主打产品</span>
+          <h3>美国入籍考试 128 题中英对照刷题手册</h3>
+          <p class="en-title en">US Naturalization Test 128 Questions Bilingual Guide</p>
+          <ul class="feat-list">
+            <li><strong>128 道官方公民题全收录</strong>，按 USCIS 官方顺序排列</li>
+            <li>每题四件套：<strong>英文原题 ＋ 中文翻译 ＋ 标准答案（中英）＋ 一句中文讲解</strong></li>
+            <li>面试时考官用英文提问——先认英文原题，再用中文理解，答题不慌</li>
+            <li>PDF 格式，手机、平板、电脑都能看，碎片时间刷题</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">$12.99</span>
+            <span class="price-note">一次购买，永久保存<br>Payhip 付款后邮箱下载</span>
+          </div>
+          <a class="btn btn-gold" href="https://payhip.com/b/ZyY6K" target="_blank" rel="noopener" style="width:100%">在 Payhip 购买这本手册</a>
+          <p class="buy-note">点击直达 Payhip 商品页完成购买与下载。</p>
+        </article>
+
+        <div class="samples">
+          <p><strong>先看三道样题</strong>——手册里每一题都是这个格式：</p>
+          <article class="qa">
+            <div class="q-num">第 1 题 · Q1</div>
+            <p class="q-en en">What is the supreme law of the land?</p>
+            <p class="q-zh">美国的最高法律是什么？</p>
+            <p class="a"><b>答案：</b><span class="en">The Constitution</span> · 宪法</p>
+            <p class="why">讲解：宪法是美国一切法律的根基，其他法律都不能与它冲突。</p>
+          </article>
+          <article class="qa">
+            <div class="q-num">第 2 题 · Q2</div>
+            <p class="q-en en">What does the Constitution do?</p>
+            <p class="q-zh">宪法有什么作用？</p>
+            <p class="a"><b>答案：</b><span class="en">Sets up the government; defines the government; protects basic rights of Americans</span> · 建立政府、界定政府权力、保护美国人的基本权利</p>
+            <p class="why">讲解：答出其中任意一项即可，记住「建政府、限权力、保权利」九个字。</p>
+          </article>
+          <article class="qa">
+            <div class="q-num">第 4 题 · Q4</div>
+            <p class="q-en en">What is an amendment?</p>
+            <p class="q-zh">什么是修正案？</p>
+            <p class="a"><b>答案：</b><span class="en">A change (to the Constitution); an addition (to the Constitution)</span> · 对宪法的修改，或对宪法的补充</p>
+            <p class="why">讲解：美国宪法不推倒重写，而是用修正案一条条打补丁，至今共27条。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="guides" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">全部产品 · ALL GUIDES</p>
+        <h2>27 份中文指南，按你要办的事找</h2>
+        <p>入籍备考、庇护与移民文件、理财报税、美国生活——每份都是照着就能做的清单或模板，其中 10 份免费领取。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类别筛选指南">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部<span class="n">27</span></button>
+        <button class="chip" type="button" data-filter="exam" aria-pressed="false">入籍考试<span class="n">1</span></button>
+        <button class="chip" type="button" data-filter="asylum" aria-pressed="false">庇护与移民文件<span class="n">10</span></button>
+        <button class="chip" type="button" data-filter="money" aria-pressed="false">理财报税<span class="n">8</span></button>
+        <button class="chip" type="button" data-filter="life" aria-pressed="false">美国生活<span class="n">8</span></button>
+      </div>
+
+      <div class="grid" id="guideGrid">
+
+        <!-- 入籍考试 -->
+        <article class="card guide" data-cat="exam">
+          <div class="g-head"><span class="g-flag">主打</span><span class="g-tag">入籍考试</span><h3>美国入籍考试 128 题中英对照刷题手册</h3></div>
+          <div class="g-body">
+            <p>128 道官方公民题全收录：英文原题＋中文翻译＋标准答案＋一句讲解，面试备考一册刷完。</p>
+            <div class="g-foot">
+              <span class="g-price">$12.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/ZyY6K" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 庇护与移民文件 -->
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>庇护陈述书写作提纲与核对清单</h3></div>
+          <div class="g-body">
+            <p>陈述书怎么写才完整：结构提纲＋逐项核对清单，落笔前先过一遍。</p>
+            <div class="g-foot">
+              <span class="g-price">$12.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/93RfF" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>庇护面谈模拟练习题库（付费版）</h3></div>
+          <div class="g-body">
+            <p>按面谈流程整理的模拟练习题，提前练答题节奏和表达，上场不慌。</p>
+            <div class="g-foot">
+              <span class="g-price">$14.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/gt50i" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>庇护证据与材料组织清单</h3></div>
+          <div class="g-body">
+            <p>证据怎么分类、排序、整理成册，递交前照单逐项核对。</p>
+            <div class="g-foot">
+              <span class="g-price">$9.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/UwDLQ" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>庇护面谈后跟进与补交材料指南</h3></div>
+          <div class="g-body">
+            <p>面谈结束不是终点：跟进节奏怎么把握，补交材料怎么准备。</p>
+            <div class="g-foot">
+              <span class="g-price">$9.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/2M1hH" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>国别状况资料整理工作表</h3></div>
+          <div class="g-body">
+            <p>把国别状况资料按主题整理成工作表，引用和查找时一查就有。</p>
+            <div class="g-foot">
+              <span class="g-price">$7.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/s0muE" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>家属附属申请与关系证明清单</h3></div>
+          <div class="g-body">
+            <p>配偶、子女附属申请要备哪些关系证明材料，逐项列清。</p>
+            <div class="g-foot">
+              <span class="g-price">$7.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/xWR7N" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>证人书面陈述（Affidavit）提纲</h3></div>
+          <div class="g-body">
+            <p>证人陈述写什么、怎么组织、如何落款，照提纲写不漏项。</p>
+            <div class="g-foot">
+              <span class="g-price">$7.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/jnDzA" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>庇护待审工作许可（EAD / I-765）时间节点清单</h3></div>
+          <div class="g-body">
+            <p>等待期、申请窗口、续期节点——关键日期一张表看清，别错过。</p>
+            <div class="g-foot">
+              <span class="g-price">$7.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/r8hJp" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-tag">庇护与移民文件</span><h3>文件翻译证明与译件格式模板</h3></div>
+          <div class="g-body">
+            <p>译件格式＋翻译证明模板，递交英文译件时照着套用即可。</p>
+            <div class="g-foot">
+              <span class="g-price">$6.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/R8l3d" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="asylum">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">庇护与移民文件</span><h3>I-589 填表要点与常见补件清单（免费版）</h3></div>
+          <div class="g-body">
+            <p>I-589 填表最容易出错的地方和常见补件原因，先免费看这一份。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>完全免费</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/Ch9ML" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 理财报税 -->
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-flag">打包推荐</span><span class="g-tag">理财报税</span><h3>新移民理财与合规包（401k·FBAR·预算表）</h3></div>
+          <div class="g-body">
+            <p>退休账户、海外账户申报、家庭预算表，一套打包搞定新移民理财合规。</p>
+            <div class="g-foot">
+              <span class="g-price">$24.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/m9LIu" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-tag">理财报税</span><h3>海外账户申报（FBAR / Form 8938）核对清单</h3></div>
+          <div class="g-body">
+            <p>哪些海外账户要报、报哪张表、截止日期哪天，逐项核对不漏报。</p>
+            <div class="g-foot">
+              <span class="g-price">$14.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/9F9Qe" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-tag">理财报税</span><h3>美国LLC注册与EIN申请清单</h3></div>
+          <div class="g-body">
+            <p>从注册 LLC 到申请 EIN 的完整步骤清单，自己开公司前先看。</p>
+            <div class="g-foot">
+              <span class="g-price">$12.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/v9534" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-tag">理财报税</span><h3>401(k)、IRA 与 Roth：新移民怎么选账户</h3></div>
+          <div class="g-body">
+            <p>三种退休账户的区别、税务逻辑和选择顺序，中文讲透。</p>
+            <div class="g-foot">
+              <span class="g-price">$12.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/wx8sK" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-tag">理财报税</span><h3>自雇报税与里程表（Uber/DoorDash/Instacart）</h3></div>
+          <div class="g-body">
+            <p>跑单和自雇收入怎么报、里程怎么记录抵扣，附记账表。</p>
+            <div class="g-foot">
+              <span class="g-price">$9.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/TWmfw" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-tag">理财报税</span><h3>家庭月度预算与汇款记账表</h3></div>
+          <div class="g-body">
+            <p>每月收支和汇款记录一张表，钱花在哪、汇了多少一目了然。</p>
+            <div class="g-foot">
+              <span class="g-price">$9.99</span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/wg0jX" target="_blank" rel="noopener">在 Payhip 购买</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">理财报税</span><h3>美国报税小白指南</h3></div>
+          <div class="g-body">
+            <p>第一次报税先看这一份：谁要报、报什么表、关键日期和常见抵扣。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/4ZF90" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="money">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">理财报税</span><h3>美国信用分从0到750速成手册</h3></div>
+          <div class="g-body">
+            <p>新移民从零建立信用分的路径、节奏和最伤分的习惯。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/sQSdl" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 美国生活 -->
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>新移民美国生活指南 | New Immigrant 90-Day Guide</h3></div>
+          <div class="g-body">
+            <p>刚落地 90 天先办什么、后办什么：证件、银行、手机、住址，按节奏排好。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/0yDtc" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>美国驾照与 REAL ID 办理清单（分州对照）</h3></div>
+          <div class="g-body">
+            <p>驾照和 REAL ID 要带什么材料、走什么流程，分州对照查。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/0KJeV" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>美国租房买房避坑清单</h3></div>
+          <div class="g-body">
+            <p>看房查什么、租约和合同里哪些条款是坑、押金怎么保护，签约前逐项打勾。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/d0tMG" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>美国医疗保险看懂就省钱</h3></div>
+          <div class="g-body">
+            <p>保险术语、就医选择和账单核对怎么看，少花冤枉钱。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/uVXDo" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>在美国买车不被坑</h3></div>
+          <div class="g-body">
+            <p>买车谈判、贷款和隐藏费用在哪，签字前先看这一份。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/ZgXnS" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>美国常见诈骗识别清单（写给华人家庭）</h3></div>
+          <div class="g-body">
+            <p>针对华人家庭的常见骗局识别清单，值得转发给爸妈一起看。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/Xq1e3" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>美国生活省钱清单 | US Money-Saving Checklist</h3></div>
+          <div class="g-body">
+            <p>日常开支里能省的地方，一张清单从头到尾过一遍。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/0CyNl" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="life">
+          <div class="g-head"><span class="g-flag">免费</span><span class="g-tag">美国生活</span><h3>年度购物季省钱日历</h3></div>
+          <div class="g-body">
+            <p>一年里什么时候买什么最划算，照着日历等折扣再下手。</p>
+            <div class="g-foot">
+              <span class="g-price free">免费领取<small>$0+ · 可自愿付费支持</small></span>
+              <a class="btn btn-navy btn-sm" href="https://payhip.com/b/sxZ4B" target="_blank" rel="noopener">免费领取</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="grid-note">价格与上架状态以 Payhip 店铺商品页为准；免费领取的 $0+ 指南可在结账时自愿付费支持。</p>
+    </div>
+  </section>
+
+  <!-- BUNDLE -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="bundle">
+        <div>
+          <h2>新移民理财与合规包，一套备齐</h2>
+          <p>401(k) 怎么选、海外账户 FBAR 怎么报、家庭预算怎么记——把理财报税里最容易踩坑的三件事打包成一份，适合刚在美国站稳脚跟、开始认真管钱的家庭。</p>
+        </div>
+        <div class="b-side">
+          <p class="b-price">$24.99<small>401k · FBAR · 预算表</small></p>
+          <a class="btn btn-gold" href="https://payhip.com/b/m9LIu" target="_blank" rel="noopener">在 Payhip 购买合规包</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + FAQ -->
+  <section id="about" style="padding-top:0">
+    <div class="wrap">
+      <div class="about-grid">
+        <article class="card about-card">
+          <h3>关于 1984 · GodB1essUSA</h3>
+          <p>我是 1984，在 X 和 TikTok 上以 <strong>GodB1essUSA</strong> 的名字分享在美国生活的实用信息。TikTok 上每天更新一条入籍考试题视频，中英对照讲解——这本128题手册，就是把每天讲的题整理成可以系统复习的一册。</p>
+          <p>这些指南的原则很简单：中文讲透、只留干货、照着清单就能做。</p>
+          <div class="socials">
+            <a href="https://x.com/GodB1essUSA" target="_blank" rel="noopener">X · @GodB1essUSA</a>
+            <a href="https://www.tiktok.com/@godb1essusa" target="_blank" rel="noopener">TikTok · @godb1essusa</a>
+            <a href="https://payhip.com/GodB1essUSA" target="_blank" rel="noopener">Payhip 店铺</a>
+          </div>
+        </article>
+
+        <div id="faq">
+          <div class="sec-head" style="margin-bottom:20px">
+            <p class="kicker">常见问题 · FAQ</p>
+            <h2 style="font-size:1.5rem">买之前，先弄清这几件事</h2>
+          </div>
+          <details class="faq">
+            <summary>付款后怎么拿到 PDF？</summary>
+            <div class="faq-body"><p>所有产品通过 Payhip 销售。付款（或免费领取）完成后，Payhip 会把下载链接发到你填写的邮箱，点开即可下载 PDF；也可以在完成页面直接下载。请留意垃圾邮件箱。</p></div>
+          </details>
+          <details class="faq">
+            <summary>免费领取的指南真的不要钱吗？</summary>
+            <div class="faq-body"><p>标「免费领取」的是 $0+ 产品：结账时填 0 就能免费下载，也可以自愿付一点支持作者。I-589 免费版则是完全免费。</p></div>
+          </details>
+          <details class="faq">
+            <summary>手机上能看吗？</summary>
+            <div class="faq-body"><p>能。全部是标准 PDF，手机、平板、电脑都能打开。入籍手册适合碎片时间刷题；清单类指南也可以打印出来逐项打勾。</p></div>
+          </details>
+          <details class="faq">
+            <summary>入籍手册是官方题库吗？</summary>
+            <div class="faq-body"><p>手册收录 USCIS 公布的 128 道公民考试题，按官方顺序排列，附中文翻译、标准答案和一句讲解，方便中文母语者理解记忆。考试政策如有调整，请以 USCIS 官网最新公布为准。</p></div>
+          </details>
+          <details class="faq">
+            <summary>可以退款吗？</summary>
+            <div class="faq-body"><p>退款通过 Payhip 处理。如下载或文件有问题，先通过 Payhip 订单邮件联系处理；符合 Payhip 退款政策的订单可申请退款。</p></div>
+          </details>
+          <details class="faq">
+            <summary>这些指南能代替律师或会计师吗？</summary>
+            <div class="faq-body"><p>不能。所有 PDF 都是中文实用信息整理，帮助你先弄懂流程和要点，不构成法律、移民或税务建议。涉及个人案件时，请咨询持牌律师或会计师。</p></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">God<b>B1ess</b>USA</div>
+    <nav aria-label="页脚导航">
+      <a href="#flagship">入籍128题手册</a>
+      <a href="#guides">全部产品</a>
+      <a href="https://payhip.com/GodB1essUSA" target="_blank" rel="noopener">Payhip 店铺</a>
+      <a href="https://x.com/GodB1essUSA" target="_blank" rel="noopener">X @GodB1essUSA</a>
+      <a href="https://www.tiktok.com/@godb1essusa" target="_blank" rel="noopener">TikTok @godb1essusa</a>
+    </nav>
+    <p class="fine">本站所有 PDF 为中文实用信息指南，不构成法律、移民或税务建议；入籍考试题目与政策以 USCIS 官方公布为准。产品通过 Payhip 销售与交付。</p>
+    <p class="fine en">Practical Chinese-language guides for life in the U.S. Not legal, immigration, or tax advice.</p>
+  </div>
+</footer>
+
+<div class="buybar">
+  <div class="bb-text">
+    <div class="bb-title">入籍128题中英对照刷题手册</div>
+    <div class="bb-price">$12.99 · Payhip 下载</div>
+  </div>
+  <a class="btn btn-gold btn-sm" href="https://payhip.com/b/ZyY6K" target="_blank" rel="noopener">去购买</a>
+</div>
+
+<script>
+(function(){
+  /* category filter */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#guideGrid .guide');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        card.hidden = !(f === 'all' || card.getAttribute('data-cat') === f);
+      });
+    });
+  });
+
+  /* ---------- 中文 / EN toggle ----------
+     Product titles stay in their original Chinese (real Payhip titles);
+     EN mode adds an English subtitle under each. Prices/links unchanged. */
+  var TEXT = {
+    "入籍手册": "Citizenship Guide",
+    "全部产品": "All Guides",
+    "关于 1984": "About 1984",
+    "常见问题": "FAQ",
+    "去 Payhip 店铺": "Visit Payhip Store",
+    "在美华人 · 中文实用指南": "For Chinese Speakers in the U.S.",
+    "入籍128题手册系统备考，庇护与移民文件、理财报税、驾照租房等 27 份中文 PDF 清单——手机上就能看，照着清单逐项做，多份免费领取。": "A 128-question citizenship study guide plus 27 Chinese-language PDF checklists — asylum and immigration paperwork, taxes and money, licenses, housing and more. Read on your phone, work through them item by item; several are free.",
+    "Practical Chinese-language PDF guides for life in the U.S. — citizenship test, immigration paperwork, taxes & money, and everyday life. Several are free.": "面向在美华人的中文实用 PDF 指南——入籍考试、移民文件、理财报税与日常生活，多份免费领取。",
+    "入籍128题手册 · $12.99": "Citizenship 128Q Guide · $12.99",
+    "浏览全部 27 份指南": "Browse all 27 guides",
+    "全中文讲解": "Explained in Chinese",
+    "多份免费领取": "Several free guides",
+    "Payhip 付款后邮箱下载": "Download link emailed via Payhip",
+    "GODB1ESSUSA · 入籍备考": "GODB1ESSUSA · CITIZENSHIP PREP",
+    "U.S. Naturalization Test": "美国入籍考试",
+    "128 Questions · Bilingual Guide": "128题 · 中英对照手册",
+    "按官方顺序排列": "In official USCIS order",
+    "主打产品 · FLAGSHIP": "FLAGSHIP",
+    "入籍考试，一本手册搞定128题": "One guide for all 128 citizenship questions",
+    "为正在准备入籍面试的华人申请人而做，也适合子女买给父母一起备考：不用啃英文题库，每道题都有中文对照和一句讲清「为什么」。": "Made for Chinese-speaking applicants preparing for the naturalization interview — and for adult children helping their parents study. No wrestling with an English-only question bank: every question comes with a Chinese translation and a one-line explanation.",
+    "主打产品": "Flagship",
+    "面试时考官用英文提问——先认英文原题，再用中文理解，答题不慌": "Officers ask in English — recognize the original question, understand it in Chinese, answer with confidence",
+    "PDF 格式，手机、平板、电脑都能看，碎片时间刷题": "PDF format for phone, tablet, or computer — study a few questions whenever you have a spare minute",
+    "一次购买，永久保存": "One-time purchase, yours to keep",
+    "在 Payhip 购买这本手册": "Buy this guide on Payhip",
+    "点击直达 Payhip 商品页完成购买与下载。": "Goes straight to the Payhip product page to buy and download.",
+    "第 1 题 · Q1": "Question 1 · Q1",
+    "第 2 题 · Q2": "Question 2 · Q2",
+    "第 4 题 · Q4": "Question 4 · Q4",
+    "What is the supreme law of the land?": "美国的最高法律是什么？",
+    "美国的最高法律是什么？": "What is the supreme law of the land?",
+    "What does the Constitution do?": "宪法有什么作用？",
+    "宪法有什么作用？": "What does the Constitution do?",
+    "What is an amendment?": "什么是修正案？",
+    "什么是修正案？": "What is an amendment?",
+    "答案：": "Answer: ",
+    "The Constitution": "宪法",
+    "· 宪法": "· The Constitution",
+    "Sets up the government; defines the government; protects basic rights of Americans": "建立政府；界定政府权力；保护美国人的基本权利",
+    "· 建立政府、界定政府权力、保护美国人的基本权利": "· Sets up the government; defines the government; protects basic rights of Americans",
+    "A change (to the Constitution); an addition (to the Constitution)": "对宪法的修改；对宪法的补充",
+    "· 对宪法的修改，或对宪法的补充": "· A change (to the Constitution); an addition (to the Constitution)",
+    "讲解：宪法是美国一切法律的根基，其他法律都不能与它冲突。": "Why: The Constitution is the foundation of all U.S. law — no other law may conflict with it.",
+    "讲解：答出其中任意一项即可，记住「建政府、限权力、保权利」九个字。": "Why: Any one of the three is enough — remember: sets up government, limits its power, protects rights.",
+    "讲解：美国宪法不推倒重写，而是用修正案一条条打补丁，至今共27条。": "Why: The Constitution is never rewritten from scratch; amendments patch it one at a time — 27 so far.",
+    "全部产品 · ALL GUIDES": "ALL GUIDES",
+    "27 份中文指南，按你要办的事找": "27 Chinese-language guides, organized by task",
+    "入籍备考、庇护与移民文件、理财报税、美国生活——每份都是照着就能做的清单或模板，其中 10 份免费领取。": "Citizenship prep, asylum and immigration paperwork, money and taxes, and everyday life in the U.S. — every guide is a checklist or template you can follow step by step, and 10 of them are free.",
+    "全部": "All",
+    "入籍考试": "Citizenship",
+    "庇护与移民文件": "Asylum & Immigration Docs",
+    "理财报税": "Money & Taxes",
+    "美国生活": "Life in the U.S.",
+    "主打": "Flagship",
+    "打包推荐": "Bundle pick",
+    "免费": "Free",
+    "在 Payhip 购买": "Buy on Payhip",
+    "免费领取": "Get it free",
+    "完全免费": "Completely free",
+    "$0+ · 可自愿付费支持": "$0+ · pay what you want",
+    "128 道官方公民题全收录：英文原题＋中文翻译＋标准答案＋一句讲解，面试备考一册刷完。": "All 128 official civics questions: English original + Chinese translation + answer + one-line explanation. One book, interview-ready.",
+    "陈述书怎么写才完整：结构提纲＋逐项核对清单，落笔前先过一遍。": "How to write a complete declaration: a structure outline plus an item-by-item checklist to review before you start.",
+    "按面谈流程整理的模拟练习题，提前练答题节奏和表达，上场不慌。": "Practice questions organized around the interview flow, so you can rehearse pacing and answers in advance.",
+    "证据怎么分类、排序、整理成册，递交前照单逐项核对。": "How to sort, order, and assemble your evidence — check every item off before filing.",
+    "面谈结束不是终点：跟进节奏怎么把握，补交材料怎么准备。": "The interview is not the finish line: follow-up timing and how to prepare supplemental documents.",
+    "把国别状况资料按主题整理成工作表，引用和查找时一查就有。": "Organize country-conditions research by topic in one worksheet, ready to cite and find.",
+    "配偶、子女附属申请要备哪些关系证明材料，逐项列清。": "Every relationship document you need for a spouse or children applying as derivatives, listed item by item.",
+    "证人陈述写什么、怎么组织、如何落款，照提纲写不漏项。": "What a witness statement should cover, how to structure it, and how to sign it — nothing left out.",
+    "等待期、申请窗口、续期节点——关键日期一张表看清，别错过。": "Waiting periods, filing windows, and renewal dates — every key deadline on one checklist.",
+    "译件格式＋翻译证明模板，递交英文译件时照着套用即可。": "Translation format plus certificate templates you can reuse for document submissions.",
+    "I-589 填表最容易出错的地方和常见补件原因，先免费看这一份。": "The most common I-589 mistakes and reasons for evidence requests — start with this free guide.",
+    "退休账户、海外账户申报、家庭预算表，一套打包搞定新移民理财合规。": "Retirement accounts, foreign-account reporting, and family budgeting in one bundle for new immigrants.",
+    "哪些海外账户要报、报哪张表、截止日期哪天，逐项核对不漏报。": "Which foreign accounts to report, on which form, and by when — checked item by item.",
+    "从注册 LLC 到申请 EIN 的完整步骤清单，自己开公司前先看。": "The full step-by-step from forming an LLC to getting an EIN — read before starting your own business.",
+    "三种退休账户的区别、税务逻辑和选择顺序，中文讲透。": "How the three retirement accounts differ, their tax logic, and which to fund first — explained in Chinese.",
+    "跑单和自雇收入怎么报、里程怎么记录抵扣，附记账表。": "How to report gig and self-employment income and log mileage for deductions, tracker included.",
+    "每月收支和汇款记录一张表，钱花在哪、汇了多少一目了然。": "Monthly income, spending, and remittances on one sheet — see exactly where the money goes.",
+    "第一次报税先看这一份：谁要报、报什么表、关键日期和常见抵扣。": "Filing for the first time? Who must file, which forms, key dates, and common deductions.",
+    "新移民从零建立信用分的路径、节奏和最伤分的习惯。": "How new immigrants build credit from zero — the path, the pace, and the habits that hurt most.",
+    "刚落地 90 天先办什么、后办什么：证件、银行、手机、住址，按节奏排好。": "Your first 90 days: IDs, bank account, phone, proof of address — in the right order.",
+    "驾照和 REAL ID 要带什么材料、走什么流程，分州对照查。": "What documents to bring and what steps to follow for a license and REAL ID, compared by state.",
+    "看房查什么、租约和合同里哪些条款是坑、押金怎么保护，签约前逐项打勾。": "What to check at viewings, which lease and contract clauses are traps, and how to protect your deposit.",
+    "保险术语、就医选择和账单核对怎么看，少花冤枉钱。": "Insurance terms, where to get care, and how to check medical bills so you do not overpay.",
+    "买车谈判、贷款和隐藏费用在哪，签字前先看这一份。": "Negotiation, financing, and hidden fees — read this before you sign anything at the dealer.",
+    "针对华人家庭的常见骗局识别清单，值得转发给爸妈一起看。": "A scam-spotting checklist written for Chinese families — worth forwarding to your parents.",
+    "日常开支里能省的地方，一张清单从头到尾过一遍。": "Everyday expenses you can trim, walked through line by line.",
+    "一年里什么时候买什么最划算，照着日历等折扣再下手。": "What to buy in which month to get the best price — time your purchases to the sales.",
+    "价格与上架状态以 Payhip 店铺商品页为准；免费领取的 $0+ 指南可在结账时自愿付费支持。": "Prices and availability follow the Payhip product pages. Free $0+ guides can be downloaded for $0, or pay what you want to support the author.",
+    "新移民理财与合规包，一套备齐": "New-Immigrant Money & Compliance Bundle",
+    "401(k) 怎么选、海外账户 FBAR 怎么报、家庭预算怎么记——把理财报税里最容易踩坑的三件事打包成一份，适合刚在美国站稳脚跟、开始认真管钱的家庭。": "Choosing a 401(k), reporting foreign accounts on the FBAR, and tracking a family budget — the three easiest money traps for new immigrants, bundled into one package for families getting established in the U.S.",
+    "401k · FBAR · 预算表": "401(k) · FBAR · Budget sheets",
+    "在 Payhip 购买合规包": "Buy the bundle on Payhip",
+    "关于 1984 · GodB1essUSA": "About 1984 · GodB1essUSA",
+    "这些指南的原则很简单：中文讲透、只留干货、照着清单就能做。": "The principle behind these guides is simple: explained clearly in Chinese, no filler, and checklists you can actually follow.",
+    "Payhip 店铺": "Payhip Store",
+    "常见问题 · FAQ": "FAQ",
+    "买之前，先弄清这几件事": "Before you buy",
+    "付款后怎么拿到 PDF？": "How do I get the PDF after paying?",
+    "所有产品通过 Payhip 销售。付款（或免费领取）完成后，Payhip 会把下载链接发到你填写的邮箱，点开即可下载 PDF；也可以在完成页面直接下载。请留意垃圾邮件箱。": "Everything is sold through Payhip. After checkout (including free downloads), Payhip emails a download link to the address you entered — click it to get the PDF, or download directly from the confirmation page. Check your spam folder if it does not arrive.",
+    "免费领取的指南真的不要钱吗？": "Are the free guides really free?",
+    "标「免费领取」的是 $0+ 产品：结账时填 0 就能免费下载，也可以自愿付一点支持作者。I-589 免费版则是完全免费。": "Guides marked free are $0+ products: enter 0 at checkout to download for free, or pay any amount to support the author. The I-589 free edition is completely free.",
+    "手机上能看吗？": "Can I read them on my phone?",
+    "能。全部是标准 PDF，手机、平板、电脑都能打开。入籍手册适合碎片时间刷题；清单类指南也可以打印出来逐项打勾。": "Yes. They are standard PDFs that open on phones, tablets, and computers. The citizenship guide suits short study sessions; checklists can also be printed and ticked off item by item.",
+    "入籍手册是官方题库吗？": "Is the citizenship guide the official question bank?",
+    "手册收录 USCIS 公布的 128 道公民考试题，按官方顺序排列，附中文翻译、标准答案和一句讲解，方便中文母语者理解记忆。考试政策如有调整，请以 USCIS 官网最新公布为准。": "It contains the 128 civics questions published by USCIS, in official order, with Chinese translations, standard answers, and one-line explanations for Chinese speakers. If test policy changes, the USCIS website is the final word.",
+    "可以退款吗？": "Can I get a refund?",
+    "退款通过 Payhip 处理。如下载或文件有问题，先通过 Payhip 订单邮件联系处理；符合 Payhip 退款政策的订单可申请退款。": "Refunds are handled through Payhip. If a download or file has a problem, reply to your Payhip order email first; orders covered by Payhip's refund policy can be refunded.",
+    "这些指南能代替律师或会计师吗？": "Do these guides replace a lawyer or accountant?",
+    "不能。所有 PDF 都是中文实用信息整理，帮助你先弄懂流程和要点，不构成法律、移民或税务建议。涉及个人案件时，请咨询持牌律师或会计师。": "No. These PDFs are practical information in Chinese to help you understand the process and key points first. They are not legal, immigration, or tax advice — for your own case, consult a licensed attorney or accountant.",
+    "入籍128题手册": "Citizenship 128Q Guide",
+    "本站所有 PDF 为中文实用信息指南，不构成法律、移民或税务建议；入籍考试题目与政策以 USCIS 官方公布为准。产品通过 Payhip 销售与交付。": "All PDFs on this site are practical information guides in Chinese and do not constitute legal, immigration, or tax advice. Citizenship test questions and policy follow official USCIS publications. Products are sold and delivered through Payhip.",
+    "Practical Chinese-language guides for life in the U.S. Not legal, immigration, or tax advice.": "面向在美华人的中文实用指南。不构成法律、移民或税务建议。",
+    "入籍128题中英对照刷题手册": "Citizenship 128Q Bilingual Guide",
+    "$12.99 · Payhip 下载": "$12.99 · via Payhip",
+    "去购买": "Buy now"
+  };
+  var HTML = {
+    "在美国生活，<br>先把<span class=\"hl\">最难的几件事</span>弄明白": "New to life in America?<br>Start with <span class=\"hl\">the hardest parts</span>, explained",
+    "美国入籍考试<br><em>128题</em>中英对照<br>刷题手册": "U.S. Citizenship Test<br><em>128 Questions</em><br>Bilingual Study Guide",
+    "英文原题 ＋ 中文翻译<br>标准答案（中英）<br>每题一句中文讲解": "Questions in English + Chinese<br>Answers in both languages<br>One-line explanation per question",
+    "<strong>128 道官方公民题全收录</strong>，按 USCIS 官方顺序排列": "<strong>All 128 official civics questions</strong>, in USCIS order",
+    "每题四件套：<strong>英文原题 ＋ 中文翻译 ＋ 标准答案（中英）＋ 一句中文讲解</strong>": "Every question includes: <strong>English original + Chinese translation + answer in both languages + one-line explanation</strong>",
+    "<strong>先看三道样题</strong>——手册里每一题都是这个格式：": "<strong>Three sample questions</strong> — every question in the guide follows this format:",
+    "我是 1984，在 X 和 TikTok 上以 <strong>GodB1essUSA</strong> 的名字分享在美国生活的实用信息。TikTok 上每天更新一条入籍考试题视频，中英对照讲解——这本128题手册，就是把每天讲的题整理成可以系统复习的一册。": "I am 1984, sharing practical information about life in the U.S. as <strong>GodB1essUSA</strong> on X and TikTok. I post one citizenship test question video every day with bilingual explanations — this 128-question guide collects them into one book you can study systematically."
+  };
+  var SUBS = {
+    "美国入籍考试 128 题中英对照刷题手册": "U.S. Citizenship Test: 128 Questions Bilingual Study Guide",
+    "庇护陈述书写作提纲与核对清单": "Asylum Declaration Outline & Checklist",
+    "庇护面谈模拟练习题库（付费版）": "Asylum Interview Mock Question Bank (Paid)",
+    "庇护证据与材料组织清单": "Asylum Evidence & Document Organization Checklist",
+    "庇护面谈后跟进与补交材料指南": "After the Asylum Interview: Follow-Up & Supplemental Documents",
+    "国别状况资料整理工作表": "Country Conditions Research Worksheet",
+    "家属附属申请与关系证明清单": "Derivative Family Members & Relationship Evidence Checklist",
+    "证人书面陈述（Affidavit）提纲": "Witness Affidavit Outline",
+    "庇护待审工作许可（EAD / I-765）时间节点清单": "Asylum EAD (I-765) Timeline Checklist",
+    "文件翻译证明与译件格式模板": "Translation Certificate & Format Templates",
+    "I-589 填表要点与常见补件清单（免费版）": "Form I-589 Filing Tips & Common RFE Checklist (Free)",
+    "新移民理财与合规包（401k·FBAR·预算表）": "New-Immigrant Money & Compliance Bundle (401k · FBAR · Budget)",
+    "海外账户申报（FBAR / Form 8938）核对清单": "Foreign Account Reporting (FBAR / Form 8938) Checklist",
+    "美国LLC注册与EIN申请清单": "U.S. LLC Formation & EIN Application Checklist",
+    "401(k)、IRA 与 Roth：新移民怎么选账户": "401(k), IRA & Roth: Choosing Retirement Accounts",
+    "自雇报税与里程表（Uber/DoorDash/Instacart）": "Self-Employment Taxes & Mileage Log (Uber/DoorDash/Instacart)",
+    "家庭月度预算与汇款记账表": "Family Monthly Budget & Remittance Tracker",
+    "美国报税小白指南": "U.S. Tax Filing Beginner's Guide",
+    "美国信用分从0到750速成手册": "Credit Score 0 to 750 Fast-Track Guide",
+    "新移民美国生活指南 | New Immigrant 90-Day Guide": "Your first 90 days in the U.S., step by step",
+    "美国驾照与 REAL ID 办理清单（分州对照）": "Driver's License & REAL ID Checklist (by State)",
+    "美国租房买房避坑清单": "Renting & Buying a Home: Pitfall Checklist",
+    "美国医疗保险看懂就省钱": "Understanding U.S. Health Insurance to Save Money",
+    "在美国买车不被坑": "Buying a Car in the U.S. Without Getting Ripped Off",
+    "美国常见诈骗识别清单（写给华人家庭）": "Common Scams Targeting Chinese Families: How to Spot Them",
+    "美国生活省钱清单 | US Money-Saving Checklist": "Everyday ways to cut costs in the U.S.",
+    "年度购物季省钱日历": "Annual Shopping-Season Savings Calendar"
+  };
+
+  /* English subtitle under each product title (shown in EN mode) */
+  document.querySelectorAll('#guideGrid .guide h3').forEach(function(h3){
+    var sub = SUBS[h3.textContent.trim()];
+    if (!sub) return;
+    var div = document.createElement('div');
+    div.className = 'en-sub';
+    div.textContent = sub;
+    h3.parentNode.insertBefore(div, h3.nextSibling);
+  });
+
+  /* collect translatable nodes once, remember originals */
+  var htmlNodes = [];
+  document.querySelectorAll('h1, .book .b-title, .book .b-feat, .feat-list li, .samples > p, .about-card p').forEach(function(el){
+    var key = el.innerHTML.trim();
+    if (HTML[key]) htmlNodes.push({el: el, orig: el.innerHTML, en: HTML[key]});
+  });
+  var inHtmlNode = function(node){
+    return htmlNodes.some(function(h){ return h.el.contains(node); });
+  };
+  var textNodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(node){
+      var p = node.parentNode;
+      if (!p || p.nodeName === 'SCRIPT' || p.nodeName === 'STYLE') return NodeFilter.FILTER_REJECT;
+      if (p.closest && p.closest('.lang-toggle, .en-sub')) return NodeFilter.FILTER_REJECT;
+      if (inHtmlNode(node)) return NodeFilter.FILTER_REJECT;
+      return TEXT[node.nodeValue.trim()] ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }
+  });
+  while (walker.nextNode()){
+    var n = walker.currentNode;
+    var m = n.nodeValue.match(/^(\s*)([\s\S]*?)(\s*)$/);
+    textNodes.push({node: n, orig: n.nodeValue, pre: m[1], post: m[3], en: TEXT[m[2]]});
+  }
+
+  var TITLES = {
+    zh: 'GodB1essUSA · 在美华人中文实用指南',
+    en: 'GodB1essUSA · Practical Guides for Chinese Speakers in the U.S.'
+  };
+  var currentLang = 'zh'; /* remembered in-page for this visit */
+  function setLang(lang){
+    currentLang = lang;
+    var en = lang === 'en';
+    document.body.classList.toggle('lang-en', en);
+    document.documentElement.lang = en ? 'en' : 'zh-CN';
+    document.title = TITLES[lang];
+    textNodes.forEach(function(t){ t.node.nodeValue = en ? t.pre + t.en + t.post : t.orig; });
+    htmlNodes.forEach(function(h){ h.el.innerHTML = en ? h.en : h.orig; });
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+    });
+    var nav = document.querySelector('.topnav');
+    if (nav) nav.setAttribute('aria-label', en ? 'Site navigation' : '站内导航');
+    var filters = document.querySelector('.filters');
+    if (filters) filters.setAttribute('aria-label', en ? 'Filter guides by category' : '按类别筛选指南');
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-set-lang')); });
+  });
+})();
+</script>
+</body>
+</html>
