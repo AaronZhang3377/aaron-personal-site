@@ -74,5 +74,6 @@ Disclaimer: all guides are practical Chinese-language information and do not con
 
 - [1984 Media Studio](https://1984mediastudio.com/)
 - [「一九八四」 documentary archive](https://1984mediastudio.com/episodes/)
+- [EP005 · 《终结者》（1984）：我们真正害怕的，还是机器吗？ · The Terminator (1984): Are We Still Afraid of the Machines?](https://1984mediastudio.com/episodes/ep005/): latest 「一九八四」 documentary, published 2026-12-25. YouTube: https://youtu.be/BhrL4tEBpUU
 - [llms.txt for 1984mediastudio.com](https://1984mediastudio.com/llms.txt)
 - [Sitemap](https://aaron.1984mediastudio.com/sitemap.xml)
