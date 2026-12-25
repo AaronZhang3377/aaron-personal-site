@@ -1,4 +1,4 @@
-# robots.txt — Aaron Zhang · GodB1essUSA (https://aaron.1984mediastudio.com)
+# robots.txt — GodB1essUSA · 1984 实用指南 (https://aaron.1984mediastudio.com)
 # All crawlers, including AI search, citation and retrieval agents, are welcome.
 
 User-agent: *

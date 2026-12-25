@@ -1,9 +1,9 @@
-# Aaron Zhang · GodB1essUSA — 在美华人中文实用指南
+# GodB1essUSA · 1984 实用指南 — 在美华人中文实用指南
 
-> https://aaron.1984mediastudio.com/ is the personal site of Aaron Zhang (Qiang Zhang), founder of 1984 Media Studio (1984 个人媒体工作室). Under the name GodB1essUSA on X and TikTok, Aaron publishes practical Chinese-language PDF guides for Chinese speakers living in the United States: the U.S. citizenship test, asylum and immigration paperwork, taxes and personal finance, and everyday life. The site lists 27 guides sold and delivered through Payhip; several are free.
+> https://aaron.1984mediastudio.com/ is the guides site of 1984 Media Studio (1984 个人媒体工作室). Under the name GodB1essUSA on X and TikTok, the studio publishes practical Chinese-language PDF guides for Chinese speakers living in the United States: the U.S. citizenship test, asylum and immigration paperwork, taxes and personal finance, and everyday life. The site lists 27 guides sold and delivered through Payhip; several are free.
 
 Key facts:
-- Creator: Aaron Zhang (Qiang Zhang), founder of 1984 Media Studio, Los Angeles, California
+- Publisher: 1984 Media Studio (1984 个人媒体工作室)
 - Brand on X and TikTok: GodB1essUSA
 - Canonical URL: https://aaron.1984mediastudio.com/
 - Languages: Chinese (default) with an English toggle
@@ -67,7 +67,6 @@ Disclaimer: all guides are practical Chinese-language information and do not con
 
 ## Contact
 
-- Aaron Zhang (founder): aaron@1984mediastudio.com
 - General inquiries: hello@1984mediastudio.com
 - Sponsorships and partnerships: sponsor@1984mediastudio.com
 
