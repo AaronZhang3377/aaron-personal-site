@@ -76,6 +76,7 @@ Disclaimer: all guides are practical Chinese-language information and do not con
 - [「一九八四」 documentary archive](https://1984mediastudio.com/episodes/)
 - [EP001 · 阿波罗13号：方滤罐怎么接上圆接口？一卷胶带救回3名宇航员的真实NASA档案 · Apollo 13: How Do You Fit a Square Filter into a Round Opening?](https://1984mediastudio.com/episodes/ep001/): 「一九八四」 documentary, published 2026-12-21. YouTube: https://youtu.be/xZbtZf_ZVY8
 - [EP005 · 《终结者》（1984）：我们真正害怕的，还是机器吗？ · The Terminator (1984): Are We Still Afraid of the Machines?](https://1984mediastudio.com/episodes/ep005/): 「一九八四」 documentary, published 2026-12-25. YouTube: https://youtu.be/BhrL4tEBpUU
-- [EP006 · 奥威尔《一九八四》：一个人如何开始爱上囚禁自己的人？ · George Orwell's 1984: How a Person Learns to Love Their Captor](https://1984mediastudio.com/episodes/ep006/): latest 「一九八四」 documentary, published 2026-12-25. YouTube: https://youtu.be/j97zg6LmmzA
+- [EP006 · 奥威尔《一九八四》：一个人如何开始爱上囚禁自己的人？ · George Orwell's 1984: How a Person Learns to Love Their Captor](https://1984mediastudio.com/episodes/ep006/): 「一九八四」 documentary, published 2026-12-25. YouTube: https://youtu.be/j97zg6LmmzA
+- [EP007 · 圣诞快乐，坂本先生：一架被海啸泡过的钢琴，教会我们停下来聆听 · Merry Christmas, Mr. Sakamoto: A Piano Soaked by a Tsunami Teaches Us to Stop and Listen](https://1984mediastudio.com/episodes/ep007/): latest 「一九八四」 documentary, published 2026-12-26. YouTube: https://youtu.be/kxrzWht4EuM
 - [llms.txt for 1984mediastudio.com](https://1984mediastudio.com/llms.txt)
 - [Sitemap](https://aaron.1984mediastudio.com/sitemap.xml)
